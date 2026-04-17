@@ -1,7 +1,8 @@
 :root {
-  --primary: #4f46e5;
-  --secondary: #06b6d4;
-  --bg: #f8fafc;
+  --primary: #2563eb;
+  --secondary: #38bdf8;
+  --accent: #1e3a8a;
+  --bg: #eff6ff;
   --dark: #0f172a;
 }
 
@@ -17,19 +18,20 @@ html {
 }
 
 body {
-  background: var(--bg);
+  background: linear-gradient(to bottom, #eff6ff, #dbeafe);
   color: #333;
 }
 
 header {
   position: sticky;
   top: 0;
-  background: white;
+  background: rgba(255,255,255,0.9);
+  backdrop-filter: blur(10px);
   display: flex;
   justify-content: space-between;
   align-items: center;
   padding: 15px 40px;
-  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+  box-shadow: 0 4px 20px rgba(0,0,0,0.05);
   z-index: 1000;
 }
 
@@ -57,14 +59,9 @@ nav a:hover {
   gap: 30px;
 }
 
-.hero-text {
-  max-width: 500px;
-}
-
 .hero-text h2 {
   font-size: 42px;
   margin-bottom: 15px;
-  color: var(--dark);
 }
 
 .hero-text span {
@@ -87,29 +84,32 @@ nav a:hover {
 
 .btn:hover {
   transform: scale(1.05);
+  box-shadow: 0 5px 20px rgba(37,99,235,0.4);
 }
 
 .hero-img img {
   width: 300px;
   border-radius: 50%;
-  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  border: 5px solid white;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.2);
 }
 
 section {
-  padding: 60px 40px;
+  padding: 70px 40px;
 }
 
-h2.section-title {
+.section-title {
   text-align: center;
   margin-bottom: 30px;
-  font-size: 28px;
-  color: var(--dark);
+  font-size: 30px;
+  color: var(--accent);
 }
 
 .about {
   text-align: center;
   max-width: 700px;
   margin: auto;
+  line-height: 1.6;
 }
 
 .projects-grid {
@@ -120,15 +120,15 @@ h2.section-title {
 
 .card {
   background: white;
-  padding: 20px;
-  border-radius: 15px;
+  padding: 25px;
+  border-radius: 20px;
   transition: 0.3s;
-  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.05);
 }
 
 .card:hover {
-  transform: translateY(-8px);
-  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 15px 35px rgba(37,99,235,0.2);
 }
 
 .skills {
@@ -136,31 +136,44 @@ h2.section-title {
   flex-wrap: wrap;
   justify-content: center;
   gap: 15px;
-  margin-top: 20px;
 }
 
 .skills span {
-  background: white;
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  color: white;
   padding: 10px 20px;
-  border-radius: 20px;
-  box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+  border-radius: 25px;
   transition: 0.3s;
 }
 
 .skills span:hover {
-  background: var(--primary);
-  color: white;
-  transform: scale(1.05);
+  transform: scale(1.1);
 }
 
-.contact {
+#testimonial {
+  background: #dbeafe;
+  border-radius: 20px;
+  margin: 20px;
+}
+
+#contact {
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  color: white;
   text-align: center;
+  border-radius: 10px;
+  margin: 10px;
+}
+
+#contact .btn {
+  background: white;
+  color: var(--primary);
+  margin-top: 10px;
 }
 
 footer {
   text-align: center;
   padding: 20px;
-  background: var(--primary);
+  background: var(--accent);
   color: white;
 }
 
@@ -181,35 +194,4 @@ footer {
   .hero-img img {
     width: 200px;
   }
-}
-/* FEATURES (biar beda dari project) */
-#features .card {
-  text-align: center;
-  font-weight: 500;
-}
-
-/* TESTIMONIAL (about jadi lebih beda) */
-#testimonial {
-  background: #eef2ff;
-}
-
-#testimonial .about {
-  font-style: italic;
-  font-size: 16px;
-}
-
-/* CTA (biar standout banget) */
-#contact {
-  background: linear-gradient(135deg, var(--primary), var(--secondary));
-  color: white;
-}
-
-#contact .btn {
-  background: white;
-  color: var(--primary);
-  margin-top: 10px;
-}
-
-#contact p {
-  color: white;
 }
